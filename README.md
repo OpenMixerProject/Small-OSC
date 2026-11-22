@@ -9,7 +9,7 @@ Small-OSC was forked from [tinyosc](https://github.com/mhroth/tinyosc) on 18.06.
 The goals:
 
 - implement the fixes distributed over all the various forks and put them into one repository
-- use it in OpenMixerControl
+- use it in [OpenMixerControl](https://github.com/OpenMixerProject/OpenMixerControl)
 
 # MicroOSC
 
