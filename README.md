@@ -131,5 +131,9 @@ small-osc is now listening on port 9000.
 Press Ctrl+C to stop.
 ```
 
+## Bugs and Ideas
+
+Please report Bugs or Submit Ideas in our central [Ticketsystem](https://github.com/OpenMixerProject/Ticketsystem/issues)
+
 ## License
 Small-OSC is published under the [ISC license](http://opensource.org/licenses/ISC). Please see the `LICENSE` file included in this repository.
