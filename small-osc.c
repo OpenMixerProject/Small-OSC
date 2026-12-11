@@ -20,7 +20,7 @@
 #include <stdio.h>
 #include <inttypes.h>
 #if _WIN32
-#include <Winsock2.h>
+#include <winsock2.h>
 #define tosc_strncpy(_dst, _src, _len) strncpy_s(_dst, _len, _src, _TRUNCATE)
 #else
 #include <netinet/in.h>
